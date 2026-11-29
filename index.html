@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlotMitra - Property Marketplace</title>
+<style>
+body{margin:0;font-family:Arial;background:#f5f7fa;color:#222}
+header{background:#123b32;color:white;padding:20px;text-align:center}
+nav{background:white;padding:15px;text-align:center}
+nav a{margin:10px;color:#123b32;text-decoration:none;font-weight:bold}
+.hero{padding:45px 20px;text-align:center;background:#e2f1e9}
+button{background:#13845b;color:white;border:0;padding:12px 22px;border-radius:6px}
+section{padding:25px}
+.card{background:white;padding:20px;margin:12px 0;border-radius:10px}
+input,select{padding:12px;margin:7px;width:85%;max-width:350px}
+footer{background:#123b32;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>🏡 PlotMitra</h1>
+<p>Apna Plot, Apna Sapna</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#plots">Plots</a>
+<a href="#sell">Sell Property</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="hero" id="home">
+<h2>Find Your Perfect Property</h2>
+<p>भारत में जमीन और प्रॉपर्टी खरीदें और बेचें।</p>
+<button onclick="document.getElementById('plots').scrollIntoView()">Explore Plots</button>
+</div>
+<section id="plots">
+<h2>Available Properties</h2>
+<div class="card">
+<h3>PlotMitra पर आपका स्वागत है!</h3>
+<p>जल्द ही यहाँ सभी प्रॉपर्टी की जानकारी दिखाई देगी।</p>
+</div>
+</section>
+<section id="sell">
+<h2>List Your Property</h2>
+<input placeholder="Property Title">
+<input placeholder="Location">
+<input placeholder="Price (₹)">
+<button onclick="alert('Property form demo only')">Submit Property</button>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>PlotMitra – Buy & Sell Properties Across India</p>
+</section>
+<footer>© 2026 PlotMitra. All Rights Reserved.</footer>
+</body>
+</html>
